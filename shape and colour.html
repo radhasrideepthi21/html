@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text and Shape Color Demo</title>
+
+    <style>
+        body {
+            background-color:light gray;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: black ;
+            text-align: center;
+        
+            
+         }
+
+        p {
+            font-size: 18px;
+            color: sky blue;   /* Text color */
+        }
+         
+                p:hover
+         {
+
+           color:blue;
+          }
+
+        .box {
+            width: 150px;
+            height: 100px;
+            background-color: pink;   /* Shape color */
+            margin: 20px;
+        }
+
+        .circle {
+            width: 120px;
+            height: 120px;
+            background-color: purple;   /* Shape color */
+            border-radius: 50%;         /* Makes circle */
+            margin: 20px;
+        }
+
+        .box:hover {
+            background-color: blue;      /* Color change on hover */
+        }
+
+        .circle:hover {
+            background-color: red;     /* Color change on hover */
+        }
+   
+    </style>
+</head>
+ 
+<body>
+
+    <h1>Text and Shape Color Demo</h1>
+
+    <p>This text is displayed in green color.</p>
+
+    <div class="box"></div>
+    <div class="circle"></div>
+
+    <p><b>Hover over the shapes to see color change.</b></p>
+
+</body>
+</html>
